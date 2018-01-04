@@ -9,5 +9,6 @@ it's simple
 * set language by `lng.setLang();`
 * > in html use
 * `data-word` Attribute to set content to element, like `<p data-word="About"></p>`
-* if you use Arabic language use this `lng.arabicDirection();`  to change direction of design. 
+* if you use Arabic language use this `lng.arabicDirection();`  to change direction of design.
+* use this for buttons or any event to switch between languages `lng.setCookieLang( language symbol string )`  
     
